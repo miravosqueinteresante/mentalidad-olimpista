@@ -23,8 +23,5 @@ jobs:
       - run: npm run validate:content
       - run: npm test
       - run: npm run build:web
-      - uses: npx/playwright-action@v1
-        with:
-          version: 1.66.1
-          with-deps: chromium
+      - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
