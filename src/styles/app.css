@@ -882,6 +882,21 @@ img {
   color: var(--gold-soft);
 }
 
+.game__message--ready {
+  color: var(--gold-bright);
+  animation: ready-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes ready-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
 .keyboard {
   display: flex;
   flex-direction: column;
@@ -941,6 +956,15 @@ img {
   background: #3b362c;
   font-size: 0.64rem;
   letter-spacing: 0.05em;
+}
+
+/* La fila está completa: ENTER se ilumina para indicar que falta enviar. */
+.key--ready {
+  border-color: var(--gold-bright);
+  background: linear-gradient(180deg, #e7bd5c, #cd9a36);
+  color: var(--ink);
+  box-shadow: 0 0 0 2px rgba(224, 180, 79, 0.55), 0 2px 0 rgba(0, 0, 0, 0.35);
+  animation: ready-pulse 1.4s ease-in-out infinite;
 }
 
 .key__enter-label {

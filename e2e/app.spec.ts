@@ -36,8 +36,13 @@ test('jugar una palabra completa gana y muestra la tarjeta del jugador', async (
   for (const letter of target) {
     await page.getByRole('button', { name: new RegExp(`^Tecla ${letter}`) }).click()
   }
-  await page.getByRole('button', { name: 'Enviar intento' }).click()
+  // Al completar la fila todavía no se envió: la app avisa y resalta ENTER.
+  const enter = page.getByRole('button', { name: 'Enviar intento' })
+  await expect(page.getByTestId('game-message')).toHaveText('¡Listo! Tocá Enter para enviar.')
+  await expect(enter).toHaveClass(/key--ready/)
+  await expect(page.getByTestId('attempts')).toHaveText('0/6')
 
+  await enter.click()
   await expect(page.getByTestId('result-card')).toBeVisible()
   await expect(page.getByTestId('result-name')).toHaveText(pool[0].knownAs)
   await expect(page.getByTestId('attempts')).toHaveText('1/6')

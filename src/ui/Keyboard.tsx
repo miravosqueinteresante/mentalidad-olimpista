@@ -7,6 +7,8 @@ interface KeyboardProps {
   onKey: (key: string) => void
   disabled: boolean
   colorblind: boolean
+  /** La fila actual ya tiene todas las letras: resalta ENTER para enviar. */
+  ready: boolean
 }
 
 const ROWS: string[][] = [
@@ -29,7 +31,7 @@ const COLORBLIND_MARK: Record<LetterState, string> = {
 
 export const KEYBOARD_KEYS = ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P', 'A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', 'Z', 'X', 'C', 'V', 'B', 'N', 'M']
 
-export function Keyboard({ keyStates, onKey, disabled, colorblind }: KeyboardProps) {
+export function Keyboard({ keyStates, onKey, disabled, colorblind, ready }: KeyboardProps) {
   const preventFocusSteal = (event: JSX.TargetedMouseEvent<HTMLButtonElement>) => {
     // Evita que el botón se quede con el foco y permite seguir escribiendo con
     // el teclado físico (Enter/Backspace/letras) sin dobles disparos.
@@ -47,6 +49,7 @@ export function Keyboard({ keyStates, onKey, disabled, colorblind }: KeyboardPro
             const classes = [
               'key',
               isEnter ? 'key--enter' : '',
+              isEnter && ready && !disabled ? 'key--ready' : '',
               isBackspace ? 'key--backspace' : '',
               state ? `key--${state}` : '',
             ]

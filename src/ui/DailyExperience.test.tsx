@@ -171,6 +171,39 @@ describe('DailyExperience: jugar', () => {
     expect(screen.getByTestId('attempts')).toHaveTextContent('0/6')
   })
 
+  it('al completar la fila avisa que falta ENTER y resalta la tecla', () => {
+    render(<DailyExperience selection={makeSelection()} />)
+    const enterKey = () => screen.getByRole('button', { name: 'Enviar intento' })
+    const typeLetters = (word: string) => {
+      for (const letter of word) fireEvent.keyDown(window, { key: letter.toLowerCase() })
+    }
+
+    typeLetters('ROME')
+    expect(enterKey()).not.toHaveClass('key--ready')
+    expect(screen.getByTestId('game-message')).toHaveTextContent('')
+
+    typeLetters('RITO')
+    expect(enterKey()).toHaveClass('key--ready')
+    expect(screen.getByTestId('game-message')).toHaveTextContent('¡Listo! Tocá Enter para enviar.')
+    expect(screen.getByTestId('attempts')).toHaveTextContent('0/6')
+
+    // Una letra de más no cambia la fila y el aviso sigue.
+    fireEvent.keyDown(window, { key: 'x' })
+    expect(screen.getByTestId('game-message')).toHaveTextContent('¡Listo! Tocá Enter para enviar.')
+
+    // Borrar una letra quita el aviso y el resaltado hasta completar de nuevo.
+    fireEvent.keyDown(window, { key: 'Backspace' })
+    expect(enterKey()).not.toHaveClass('key--ready')
+    expect(screen.getByTestId('game-message')).toHaveTextContent('')
+
+    fireEvent.keyDown(window, { key: 'o' })
+    expect(enterKey()).toHaveClass('key--ready')
+    fireEvent.keyDown(window, { key: 'Enter' })
+    expect(screen.getByTestId('attempts')).toHaveTextContent('1/6')
+    expect(enterKey()).not.toHaveClass('key--ready')
+    expect(screen.getByTestId('game-message')).toHaveTextContent('¡Correcto!')
+  })
+
   it('evalúa el intento, colorea teclas y bloquea letras de más', () => {
     render(<DailyExperience selection={makeSelection()} />)
 

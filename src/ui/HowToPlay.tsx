@@ -64,6 +64,10 @@ export function HowToPlay({ open, onClose, onOpenStats, returnFocusTo }: HowToPl
             no hay diccionario.
           </li>
           <li>
+            Cuando la fila se completa, se ilumina <strong>Enter</strong>: tocalo (o usá la tecla
+            Enter del teclado físico) para enviar el intento y ver los colores.
+          </li>
+          <li>
             Sin tildes ni Ñ: si el nombre lleva, se escribe con la letra simple (Ñ → N).
           </li>
         </ul>

@@ -87,6 +87,8 @@ export function DailyExperience({ selection }: DailyExperienceProps) {
   const finished = progress.status !== 'playing'
   const finalStatus = progress.status as Exclude<DayStatus, 'playing'>
   const hintsLeft = Math.max(0, MAX_HINTS - progress.hints.length)
+  // La fila está completa pero falta confirmar con ENTER: se avisa y se resalta la tecla.
+  const rowComplete = !finished && current.length === target.length
   const era =
     player.to === null
       ? `Desde ${player.from}`
@@ -366,8 +368,13 @@ export function DailyExperience({ selection }: DailyExperienceProps) {
                 <span class="game__hint-note">No gasta intentos · máx. {MAX_HINTS}</span>
               </div>
 
-              <p class="game__message" role="status" aria-live="polite" data-testid="game-message">
-                {message}
+              <p
+                class={`game__message${rowComplete && !message ? ' game__message--ready' : ''}`}
+                role="status"
+                aria-live="polite"
+                data-testid="game-message"
+              >
+                {message || (rowComplete ? '¡Listo! Tocá Enter para enviar.' : '')}
               </p>
 
               <Keyboard
@@ -375,6 +382,7 @@ export function DailyExperience({ selection }: DailyExperienceProps) {
                 onKey={handleKey}
                 disabled={finished}
                 colorblind={settings.colorblind}
+                ready={rowComplete}
               />
             </div>
 
