@@ -1,0 +1,45 @@
+:root {
+  /* Tinta, papel y dorado: programa de estadio editorial */
+  --ink: #141310;
+  --ink-2: #1d1a15;
+  --ink-3: #2a251d;
+  --ink-soft: #3a352b;
+  --paper: #f3eee2;
+  --paper-2: #ebe4d4;
+  --paper-3: #dfd5c0;
+  --cream: #f7f1e3;
+  --cream-soft: rgba(247, 241, 227, 0.72);
+
+  --gold: #c59633;
+  --gold-deep: #8f6a1c;
+  --gold-bright: #e0b44f;
+  --gold-soft: #f1d898;
+  --gold-wash: rgba(197, 150, 51, 0.12);
+
+  --muted: #6a6254;
+  --muted-2: #8a8274;
+  --line: rgba(20, 19, 16, 0.13);
+  --line-strong: rgba(20, 19, 16, 0.26);
+
+  --green: #2f6b4f;
+  --green-deep: #255640;
+  --green-wash: rgba(47, 107, 79, 0.12);
+  --yellow: #e0b44f;
+  --gray-tile: #353129;
+  --gray-key: #1f1c17;
+
+  --danger: #9c3b2b;
+
+  --font-display: 'Archivo Variable', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3 Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 26px;
+
+  --shadow-frame: 0 32px 80px -24px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.07);
+  --shadow-panel: 0 3px 0 rgba(20, 19, 16, 0.2), 0 18px 34px -22px rgba(20, 19, 16, 0.55);
+  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+}

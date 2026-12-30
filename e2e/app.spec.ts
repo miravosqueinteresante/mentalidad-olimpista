@@ -1,0 +1,79 @@
+import { readFileSync } from 'node:fs'
+import { test, expect } from '@playwright/test'
+
+/**
+ * El E2E congela el reloj en el epoch (día 0) para tener una selección
+ * determinista: primera frase y primera palabra del pozo (lote de lanzamiento).
+ */
+const content = JSON.parse(
+  readFileSync(new URL('../public/content.json', import.meta.url), 'utf8'),
+)
+
+const quote = content.quotes[0]
+const pool = content.players.filter(
+  (p: { wordleWord: string | null }) => typeof p.wordleWord === 'string',
+)
+const target: string = pool[0].wordleWord
+
+test.beforeEach(async ({ page }) => {
+  await page.clock.install()
+  await page.clock.setFixedTime(new Date('2027-01-01T12:00:00Z'))
+})
+
+test('muestra la frase del día y la grilla del largo del jugador', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByTestId('quote-text')).toHaveText(quote.text)
+  await expect(page.getByTestId('date-label')).toHaveText(/1 de enero de 2027/)
+  const board = page.getByTestId('board')
+  await expect(board).toHaveAttribute('data-length', String(target.length))
+  await expect(board.locator('[data-row="0"] [role="gridcell"]')).toHaveCount(target.length)
+  await expect(page.getByTestId('attempts')).toHaveText('0/6')
+})
+
+test('jugar una palabra completa gana y muestra la tarjeta del jugador', async ({ page }) => {
+  await page.goto('/')
+
+  for (const letter of target) {
+    await page.getByRole('button', { name: new RegExp(`^Tecla ${letter}`) }).click()
+  }
+  await page.getByRole('button', { name: 'Enviar intento' }).click()
+
+  await expect(page.getByTestId('result-card')).toBeVisible()
+  await expect(page.getByTestId('result-name')).toHaveText(pool[0].knownAs)
+  await expect(page.getByTestId('attempts')).toHaveText('1/6')
+  // El único Compartir queda al final, después del juego.
+  const share = page.getByTestId('share-button')
+  await expect(share).toHaveText('Compartir')
+  await expect(share).toBeVisible()
+})
+
+test('"Cómo jugar" abre el reglamento y cierra con Escape', async ({ page }) => {
+  await page.goto('/')
+  await page
+    .getByRole('navigation', { name: 'Secciones', exact: true })
+    .getByRole('button', { name: 'Cómo jugar' })
+    .click()
+  const dialog = page.getByRole('dialog', { name: 'Cómo jugar' })
+  await expect(dialog).toContainText('seis intentos')
+  await expect(dialog).toContainText('Pista')
+  await page.keyboard.press('Escape')
+  await expect(page.getByTestId('modal')).toHaveCount(0)
+})
+
+test('la vista "Fuentes" lista las frases con fuente enlazada', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('link', { name: 'Fuentes' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Fuentes')
+  const quoteLink = page.locator(`a[href="${quote.source.url}"]`).first()
+  await expect(quoteLink).toBeVisible()
+  await expect(quoteLink).toContainText(quote.source.outlet)
+})
+
+test('hay enlace de descarga del APK en la web', async ({ page }) => {
+  await page.goto('/')
+  const link = page.getByTestId('apk-link')
+  await expect(link).toHaveAttribute(
+    'href',
+    'https://github.com/miravosqueinteresante/mentalidad-olimpista/releases/latest/download/mentalidad-olimpista.apk',
+  )
+})
