@@ -1,0 +1,740 @@
+[
+  {
+    "id": "cubilla-1979-campeones-locales",
+    "text": "Ustedes ya son campeones locales, por eso yo vengo a ganar la Copa Libertadores.",
+    "author": {
+      "id": "luis-cubilla",
+      "name": "Luis Cubilla",
+      "role": "tecnico",
+      "era": "DT (1979, 1990)"
+    },
+    "context": "Presentación ante el plantel de Olimpia, el 10 de enero de 1979.",
+    "year": 1979,
+    "source": {
+      "outlet": "La Nación (Paraguay)",
+      "title": "Luis Cubilla fue un ganador incurable",
+      "url": "https://lanacion.com.py/la-nacion-del-finde/2026/01/17/luis-cubilla-fue-un-ganador-incurable",
+      "publishedAt": "2026-01-17"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La Nación la califica como «su icónica frase». Última Hora (27/07/2009) registra una versión resumida: «Vengo a ganar la Libertadores»."
+  },
+  {
+    "id": "odd-1979-gloria-no-tiene-precio",
+    "text": "La gloria no tiene precio.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "Frase con que ODD habría ratificado su negativa a la propuesta de Alberto J. Armando en 1979.",
+    "year": 1979,
+    "source": {
+      "outlet": "Versus",
+      "title": "\"La gloria no tiene precio\": La frase que inmortalizó Osvaldo Domínguez Dibb",
+      "url": "https://www.versus.com.py/versus/2024/02/02/la-gloria-no-tiene-precio-la-frase-que-inmortalizo-osvaldo-dominguez-dibb",
+      "publishedAt": "2024-02-02"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "El artículo la presenta como frase inmortalizada surgida en la previa de la final de 1979 y como ratificación posterior de la anécdota."
+  },
+  {
+    "id": "odd-2021-gloria-eterna",
+    "text": "Ese día marcamos la gloria eterna para Olimpia [...] Fue apasionante todo el proceso. El logro de la Copa Libertadores fue dar el paso a la gloria eterna, porque ahí logramos la Interamericana y la Intercontinental.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "A 42 años del título de 1979, recuerda lo que significó la primera Copa Libertadores.",
+    "year": 2021,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Osvaldo Domínguez Dibb: “Ese día marcamos la gloria eterna para Olimpia”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2021/07/27/osvaldo-dominguez-dibb-ese-dia-marcamos-la-gloria-eterna-para-olimpia",
+      "publishedAt": "2021-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La pausa original «(...)» se normalizó como «[...]»."
+  },
+  {
+    "id": "odd-2021-mi-pais-no-necesita-dinero",
+    "text": "Le dije mi país no necesita dinero, necesita gloria deportiva.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "Relato de su respuesta a la oferta de Alberto J. Armando antes de la final de vuelta de 1979.",
+    "year": 2021,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Osvaldo Domínguez Dibb: “Ese día marcamos la gloria eterna para Olimpia”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2021/07/27/osvaldo-dominguez-dibb-ese-dia-marcamos-la-gloria-eterna-para-olimpia",
+      "publishedAt": "2021-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "ABC Color publica la réplica sin comillas internas. Versus (02/02/2024) la cita así: «Le dije, 'mi país no necesita dinero, necesita gloria deportiva'»."
+  },
+  {
+    "id": "odd-2021-lagrimas-por-la-gloria-eterna",
+    "text": "A algunos jugadores se les cayeron las lágrimas de los ojos porque buscábamos la gloria eterna para la satisfacción de todo el pueblo paraguayo.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "Charla con el plantel en la víspera de la final de vuelta de la Libertadores 1979.",
+    "year": 2021,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Osvaldo Domínguez Dibb: “Ese día marcamos la gloria eterna para Olimpia”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2021/07/27/osvaldo-dominguez-dibb-ese-dia-marcamos-la-gloria-eterna-para-olimpia",
+      "publishedAt": "2021-07-27"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "odd-2021-todos-los-detalles",
+    "text": "Era difícil de ganar. Todos los detalles había que cuidar.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "Sobre el trabajo psicológico, táctico y técnico del grupo campeón de 1979.",
+    "year": 2021,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Osvaldo Domínguez Dibb: “Ese día marcamos la gloria eterna para Olimpia”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2021/07/27/osvaldo-dominguez-dibb-ese-dia-marcamos-la-gloria-eterna-para-olimpia",
+      "publishedAt": "2021-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La cita sigue a «trabajo psicológico, táctico, técnico de todo el grupo, ya sea presidente, cuerpo técnico y jugadores»."
+  },
+  {
+    "id": "tavarelli-2025-dia-memorable",
+    "text": "Fue un día memorable por el hecho de que conseguimos algo muy difícil en aquel entonces.",
+    "author": {
+      "id": "ricardo-tavarelli",
+      "name": "Ricardo Tavarelli",
+      "role": "jugador",
+      "era": "2002"
+    },
+    "context": "A 23 años de la final de la Libertadores 2002, dialogó con Fútbol a lo Grande.",
+    "year": 2025,
+    "source": {
+      "outlet": "D10",
+      "title": "Ricardo Tavarelli y el “día memorable” en la Libertadores 2002",
+      "url": "https://d10.ultimahora.com/ricardo-tavarelli-y-el-dia-memorable-en-la-libertadores-2002",
+      "publishedAt": "2025-07-31"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "tavarelli-2025-grandes-jugadores",
+    "text": "Siempre hubo grandes jugadores que pasaron por Olimpia, pero no tuvieron esa suerte. Eso nos hace que quedemos en la historia y es muy lindo.",
+    "author": {
+      "id": "ricardo-tavarelli",
+      "name": "Ricardo Tavarelli",
+      "role": "jugador",
+      "era": "2002"
+    },
+    "context": "Sobre la suerte de integrar el plantel campeón de la Libertadores 2002.",
+    "year": 2025,
+    "source": {
+      "outlet": "D10",
+      "title": "Ricardo Tavarelli y el “día memorable” en la Libertadores 2002",
+      "url": "https://d10.ultimahora.com/ricardo-tavarelli-y-el-dia-memorable-en-la-libertadores-2002",
+      "publishedAt": "2025-07-31"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "torres-2022-cubilla-cambio-la-mentalidad",
+    "text": "A Luis Cubilla le debemos muchas cosas, a él y a su equipo. Él vino a cambiar totalmente la mentalidad del fútbol paraguayo.",
+    "author": {
+      "id": "luis-torres",
+      "name": "Luis Torres",
+      "role": "jugador",
+      "era": "1979"
+    },
+    "context": "En un podcast de Última Hora por los 43 años de la primera Copa Libertadores.",
+    "year": 2022,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "La primera Copa Libertadores del Olimpia en un podcast de ÚH",
+      "url": "https://www.ultimahora.com/la-primera-copa-libertadores-delolimpia-un-podcast-uh-n3014646",
+      "publishedAt": "2022-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La cita destacada del artículo escribe «fútbol»; el cuerpo de la nota, «futbol»."
+  },
+  {
+    "id": "kiese-2022-partidos-eran-una-final",
+    "text": "Para nosotros esos partidos eran una final, y nos fuimos preparando porque esa era la mentalidad. El objetivo era ganar la copa.",
+    "author": {
+      "id": "carlos-kiese",
+      "name": "Carlos Kiese",
+      "role": "jugador",
+      "era": "1979"
+    },
+    "context": "Sobre los amistosos internacionales que prepararon al Olimpia de 1979.",
+    "year": 2022,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "La primera Copa Libertadores del Olimpia en un podcast de ÚH",
+      "url": "https://www.ultimahora.com/la-primera-copa-libertadores-delolimpia-un-podcast-uh-n3014646",
+      "publishedAt": "2022-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "Se usa la cita destacada del artículo. El cuerpo de la nota la desarrolla: «... y nos fuimos preparando de esa manera porque esa era la mentalidad»."
+  },
+  {
+    "id": "kiese-2022-frio-en-europa",
+    "text": "Fue una experiencia fantástica ir ahí a Europa; entrenar en el frío no era fácil, porque no teníamos la ropa adecuada para hacer ese tipo de entrenamiento, pero nos adaptábamos.",
+    "author": {
+      "id": "carlos-kiese",
+      "name": "Carlos Kiese",
+      "role": "jugador",
+      "era": "1979"
+    },
+    "context": "Rememorando la preparación en Europa del plantel que ganó la Intercontinental 1979.",
+    "year": 2022,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "La primera Copa Libertadores del Olimpia en un podcast de ÚH",
+      "url": "https://www.ultimahora.com/la-primera-copa-libertadores-delolimpia-un-podcast-uh-n3014646",
+      "publishedAt": "2022-07-27"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "guasch-2021-marcamos-epoca",
+    "text": "Marcamos época en esos años.",
+    "author": {
+      "id": "jorge-guasch",
+      "name": "Jorge Guasch",
+      "role": "jugador",
+      "era": "1979, 1990"
+    },
+    "context": "Sobre el hexacampeonato local de Olimpia entre 1978 y 1983.",
+    "year": 2021,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "El único hexacampeón",
+      "url": "https://www.ultimahora.com/el-unico-hexacampeon-n2922185",
+      "publishedAt": "2021-01-09"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "guasch-2021-jerarquia-en-el-alargue",
+    "text": "El equipo se portó fenomenal, marcó su jerarquía en el alargue aquella vez.",
+    "author": {
+      "id": "jorge-guasch",
+      "name": "Jorge Guasch",
+      "role": "jugador",
+      "era": "1979, 1990"
+    },
+    "context": "Sobre el alargue que definió el hexacampeonato ante Sportivo Luqueño.",
+    "year": 2021,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "El único hexacampeón",
+      "url": "https://www.ultimahora.com/el-unico-hexacampeon-n2922185",
+      "publishedAt": "2021-01-09"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "samaniego-2020-copa-libertadores-y-goleador",
+    "text": "Tengo ocho títulos locales con Olimpia. Antes, eran campeonatos anuales y no dos torneos como hoy. A nivel internacional, tengo la Copa Libertadores de 1990. Soy el único paraguayo en ser goleador de ese prestigioso torneo y campeón a la vez.",
+    "author": {
+      "id": "adriano-samaniego",
+      "name": "Adriano Samaniego",
+      "role": "jugador",
+      "era": "1990"
+    },
+    "context": "Balance de sus títulos con Olimpia y de la Copa Libertadores 1990.",
+    "year": 2020,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Para Uno, el imán que lo unió con la gloria",
+      "url": "https://www.abc.com.py/edicion-impresa/deportes/2020/04/09/para-uno-el-iman-que-lo-unio-con-la-gloria",
+      "publishedAt": "2020-04-09"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "samaniego-2020-caracter-ganador",
+    "text": "En Olimpia ya se agarraba en serio las cosas; nadie quería perder. Por eso también me formé con un carácter ganador; no quiero perder partidos.",
+    "author": {
+      "id": "adriano-samaniego",
+      "name": "Adriano Samaniego",
+      "role": "jugador",
+      "era": "1990"
+    },
+    "context": "Sobre la exigencia cotidiana en Olimpia y los inicios de su mentalidad competitiva.",
+    "year": 2020,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Para Uno, el imán que lo unió con la gloria",
+      "url": "https://www.abc.com.py/edicion-impresa/deportes/2020/04/09/para-uno-el-iman-que-lo-unio-con-la-gloria",
+      "publishedAt": "2020-04-09"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "almeida-2025-esfuerzo-y-disciplina",
+    "text": "[...] con un grupo de jugadores que queríamos ganar todo y lo conseguimos en base de mucho esfuerzo y disciplina; con una dirigencia y cuerpo técnico que sabían lo que hacían.",
+    "author": {
+      "id": "ever-hugo-almeida",
+      "name": "Ever Hugo Almeida",
+      "role": "jugador",
+      "era": "1979, 1990"
+    },
+    "context": "A 45 años de la Copa Intercontinental 1979, destaca el esfuerzo y la disciplina del plantel.",
+    "year": 2025,
+    "source": {
+      "outlet": "D10",
+      "title": "45 años de ser campeones del mundo",
+      "url": "https://d10.ultimahora.com/45-anos-de-ser-campeones-del-mundo",
+      "publishedAt": "2025-03-02"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La cita original empieza «Como decimos los viejitos: ‘Parece que fue ayer’ y hace tanto tiempo...»; se omite ese inicio con «[...]»."
+  },
+  {
+    "id": "almeida-2025-ganamos-todo",
+    "text": "Ese año fue el año que Olimpia ganó todo, todo lo que se le presentó.",
+    "author": {
+      "id": "ever-hugo-almeida",
+      "name": "Ever Hugo Almeida",
+      "role": "jugador",
+      "era": "1979, 1990"
+    },
+    "context": "Sobre la temporada 1979, en que Olimpia ganó todas las competencias que disputó.",
+    "year": 2025,
+    "source": {
+      "outlet": "D10",
+      "title": "45 años de ser campeones del mundo",
+      "url": "https://d10.ultimahora.com/45-anos-de-ser-campeones-del-mundo",
+      "publishedAt": "2025-03-02"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "almeida-2009-nadie-creia",
+    "text": "Nadie creía, ni nosotros creíamos que podíamos llegar.",
+    "author": {
+      "id": "ever-hugo-almeida",
+      "name": "Ever Hugo Almeida",
+      "role": "jugador",
+      "era": "1979, 1990"
+    },
+    "context": "A 30 años del título de 1979, recuerda la final conquistada en la Bombonera.",
+    "year": 2009,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "Celebración olimpista: 30 años de la primera hazaña",
+      "url": "https://www.ultimahora.com/celebracion-olimpista-30-anos-la-primera-hazana-n241351",
+      "publishedAt": "2009-07-27"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "El mismo artículo abre con otra frase suya: «Ni nosotros mismos lo creímos»."
+  },
+  {
+    "id": "enciso-2017-capitan-y-agradecimiento",
+    "text": "Me tocó la oportunidad de ser capitán de ese equipo, eso es un honor y un orgullo. Soy muy agradecido a mucha gente del club Olimpia, especialmente al presidente Domínguez Dibb.",
+    "author": {
+      "id": "julio-cesar-enciso",
+      "name": "Julio César Enciso",
+      "role": "jugador",
+      "era": "2002"
+    },
+    "context": "A 15 años del título de 2002, en el reencuentro de los campeones en Olimpia.",
+    "year": 2017,
+    "source": {
+      "outlet": "D10",
+      "title": "El emotivo reencuentro de los campeones franjeados",
+      "url": "https://d10.ultimahora.com/emotivo-reencuentro-los-campeones-america-del-2002-n2390389",
+      "publishedAt": "2017-08-01"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "caballero-2017-caminata-interminable",
+    "text": "Fue una caminata interminable en ese momento de ir a patear el penal. Que se mueva la red era lo que más quería en ese momento, aunque Choco Franco no quería que meta, así le tocaba patear el último y definir la tanda, así como en semifinales ante Gremio.",
+    "author": {
+      "id": "mauro-caballero",
+      "name": "Mauro Caballero",
+      "role": "jugador",
+      "era": "2002"
+    },
+    "context": "Sobre el penal decisivo que convirtió ante São Caetano en la final de 2002.",
+    "year": 2017,
+    "source": {
+      "outlet": "D10",
+      "title": "El emotivo reencuentro de los campeones franjeados",
+      "url": "https://d10.ultimahora.com/emotivo-reencuentro-los-campeones-america-del-2002-n2390389",
+      "publishedAt": "2017-08-01"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "pumpido-2020-primer-tecnico-argentino",
+    "text": "Fui el primer técnico argentino en ganar la Libertadores con un equipo del exterior. Luego la ganó el Patón Bauza con Liga de Quito.",
+    "author": {
+      "id": "nery-pumpido",
+      "name": "Nery Pumpido",
+      "role": "tecnico",
+      "era": "DT (2002)"
+    },
+    "context": "A 18 años de la Libertadores 2002, en charla con AM 1080 de Asunción.",
+    "year": 2020,
+    "source": {
+      "outlet": "Goal.com",
+      "title": "La historia de cómo Nery Pumpido llegó a Olimpia para ser campeón de América",
+      "url": "https://www.goal.com/es/noticias/la-historia-de-como-nery-pumpido-llego-a-olimpia-para-ser-campeon-de-america/wssg18zcq1g31tucnyoxppp1h",
+      "publishedAt": "2020-07-31"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "caceres-2026-club-donde-naci",
+    "text": "Prácticamente, es el club [...] donde nací y me formé. Yo me sacrifiqué para tener esa oportunidad, y la tuve con grandes futbolistas históricos del club, (que me enseñaron) el significado que tiene el club, que ha ganado prácticamente todo en nuestro fútbol.",
+    "author": {
+      "id": "julio-cesar-caceres",
+      "name": "Julio César Cáceres",
+      "role": "jugador",
+      "era": "2000-2022"
+    },
+    "context": "Sobre su formación en Olimpia, donde debutó profesionalmente en el año 2000.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Julio Cáceres, entre el amor y el agradecimiento infinito al Olimpia",
+      "url": "https://d10.ultimahora.com/julio-caceres-entre-el-amor-y-el-agradecimiento-infinito-al-olimpia",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "El original dice «el club en el donde nací»; se omitió «en el» mediante «[...]». Se clasifica como jugador por su etapa en el plantel, aunque también dirigió a Olimpia."
+  },
+  {
+    "id": "caceres-2026-nunca-nos-achicamos",
+    "text": "Se formó un grupo muy importante. Déficit íbamos a tener muchos, pero a la hora de competir era único. Se entregaba por el grupo, por la camiseta. Nunca pensamos en achicarnos, nunca nos sentíamos chicos, éramos grandes con la camiseta.",
+    "author": {
+      "id": "julio-cesar-caceres",
+      "name": "Julio César Cáceres",
+      "role": "jugador",
+      "era": "2000-2022"
+    },
+    "context": "Sobre la identidad del Olimpia campeón de la Libertadores 2002.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Julio Cáceres, entre el amor y el agradecimiento infinito al Olimpia",
+      "url": "https://d10.ultimahora.com/julio-caceres-entre-el-amor-y-el-agradecimiento-infinito-al-olimpia",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "Se conserva la transcripción oral del original: «Déficit íbamos a tener muchos»."
+  },
+  {
+    "id": "caceres-2026-escuela-odd",
+    "text": "El agradecimiento al presidente, que aparte de ganar todo, nos inculcó la forma de encarar, cómo era el pensamiento del club. Por eso, el Olimpia ha ganado muchas cosas, hay una escuela que no debería terminar nunca, es de la raíz del club.",
+    "author": {
+      "id": "julio-cesar-caceres",
+      "name": "Julio César Cáceres",
+      "role": "jugador",
+      "era": "2000-2022"
+    },
+    "context": "Sobre la huella de Osvaldo Domínguez Dibb en la identidad de Olimpia.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Julio Cáceres, entre el amor y el agradecimiento infinito al Olimpia",
+      "url": "https://d10.ultimahora.com/julio-caceres-entre-el-amor-y-el-agradecimiento-infinito-al-olimpia",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "caceres-2026-palabras-de-odd",
+    "text": "Osvaldo siempre nos incentivó también con palabras, te hacía creer lo que buscaba el club, que nosotros teníamos que tener historia grande en el club.",
+    "author": {
+      "id": "julio-cesar-caceres",
+      "name": "Julio César Cáceres",
+      "role": "jugador",
+      "era": "2000-2022"
+    },
+    "context": "Sobre cómo ODD motivaba al plantel sin depender solo del dinero.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Julio Cáceres, entre el amor y el agradecimiento infinito al Olimpia",
+      "url": "https://d10.ultimahora.com/julio-caceres-entre-el-amor-y-el-agradecimiento-infinito-al-olimpia",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "sanchez-2026-mostrar-credenciales",
+    "text": "La idea es, básicamente, que no nos vuelva a pasar lo mismo y en nuestra cancha, con nuestra gente, en nuestro país; un equipo copero como Olimpia tiene que mostrar credenciales, ya nos tocó trastabillar.",
+    "author": {
+      "id": "pablo-sanchez",
+      "name": "Pablo “Vitamina” Sánchez",
+      "role": "tecnico",
+      "era": "DT (2026)"
+    },
+    "context": "En la conferencia previa al duelo ante Vasco da Gama, por la fase de grupos de la Sudamericana 2026.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Pablo Sánchez: “Un equipo copero como Olimpia tiene que mostrar credenciales”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/05/19/pablo-sanchez-un-equipo-copero-como-olimpia-tiene-que-mostrar-credenciales",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "La nota titula con la cláusula «Un equipo copero como Olimpia tiene que mostrar credenciales»; se cita la oración completa del cuerpo."
+  },
+  {
+    "id": "sanchez-2026-salir-a-ganar",
+    "text": "Vamos a salir a ganar el partido, sin ninguna duda, tomando, obviamente, las precauciones lógicas porque tampoco nos vamos a regalar, pero nuestra idea va a ser ganar el partido, sin ninguna duda.",
+    "author": {
+      "id": "pablo-sanchez",
+      "name": "Pablo “Vitamina” Sánchez",
+      "role": "tecnico",
+      "era": "DT (2026)"
+    },
+    "context": "Sobre su planteo ante Vasco da Gama: protagonismo, sin regalarse atrás.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Pablo Sánchez: “Un equipo copero como Olimpia tiene que mostrar credenciales”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/05/19/pablo-sanchez-un-equipo-copero-como-olimpia-tiene-que-mostrar-credenciales",
+      "publishedAt": "2026-05-19"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "nogues-2026-vamos-a-dar-vuelta-esto",
+    "text": "Vamos a dar vuelta esto. Les prometo. ¡Se nos viene un gran año, olimpistas! Tenemos que estar todos juntos y creer, que así se escribe la historia. Vamos por todo.",
+    "author": {
+      "id": "rodrigo-nogues",
+      "name": "Rodrigo “Coto” Nogués",
+      "role": "dirigente",
+      "era": "Presidente (desde 2024)"
+    },
+    "context": "Mensaje en X a la hinchada el 1 de enero de 2026, tras un 2025 difícil.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Rodrigo Nogués: “Vamos a dar vuelta esto, les prometo”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/01/01/rodrigo-nogues-vamos-a-dar-vuelta-esto-les-prometo",
+      "publishedAt": "2026-01-01"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "Se omite la exclamación inicial «¡Vamos Olimpia, carajo!»; lo citado continúa desde la oración siguiente. ABC transcribe «olimpistas» y «todo» en minúscula; la tarjeta insertada del tuit muestra «Olimpistas» y «TODO»."
+  },
+  {
+    "id": "nogues-2026-te-amo-olimpia",
+    "text": "Te amo Olimpia, Te amo más que a nada. Como me enseñó mi viejo, como me enseñaron mis tíos, como lo compartimos con mis amigos. Vamos a dar todo para que el 2026 sea histórico para todos a los que la Franja Negra nos cruza el alma.",
+    "author": {
+      "id": "rodrigo-nogues",
+      "name": "Rodrigo “Coto” Nogués",
+      "role": "dirigente",
+      "era": "Presidente (desde 2024)"
+    },
+    "context": "Publicación en X sobre su vínculo familiar con el club y su promesa para 2026.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Rodrigo Nogués: “Vamos a dar vuelta esto, les prometo”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/01/01/rodrigo-nogues-vamos-a-dar-vuelta-esto-les-prometo",
+      "publishedAt": "2026-01-01"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "ABC escribe «Te amo» con mayúscula en la primera frase; la tarjeta insertada del tuit dice «te amo»."
+  },
+  {
+    "id": "ortiz-2026-dejar-todo-por-la-camiseta",
+    "text": "Siempre voy a dejar todo por esta camiseta.",
+    "author": {
+      "id": "richard-ortiz",
+      "name": "Richard Ortiz",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Tras asegurar la estrella 49 con Olimpia, el 22 de noviembre de 2026.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Richard Ortiz: “Siempre voy a dejar todo por esta camiseta”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/11/22/richard-ortiz-siempre-voy-a-dejar-todo-por-esta-camiseta",
+      "publishedAt": "2026-11-22"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "Da título a la nota; en el cuerpo aparece al final de una respuesta más extensa sobre su regreso tras una lesión: «... como dije, siempre voy a dejar todo por esta camiseta»."
+  },
+  {
+    "id": "ortiz-2026-trabajaba-en-silencio",
+    "text": "Pasaban y se decían muchas cosas, pero nunca yo respondí; obviamente, trabajaba en silencio para poder demostrar que ellos estaban equivocados y, bueno, yo estoy tranquilo en el sentido porque siempre di todo de mí y voy a dar todo hasta donde se pueda.",
+    "author": {
+      "id": "richard-ortiz",
+      "name": "Richard Ortiz",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Sobre cómo afrontó las críticas y las lesiones antes de volver a ser campeón.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Richard Ortiz: “Siempre voy a dejar todo por esta camiseta”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/11/22/richard-ortiz-siempre-voy-a-dejar-todo-por-esta-camiseta",
+      "publishedAt": "2026-11-22"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "ortiz-2026-autocritica-y-trabajo",
+    "text": "Obviamente uno tiene que aceptar también la crítica cuando no está bien la cosa y obviamente, no le vamos a dar el gusto a toda la gente, pero uno tiene que tener siempre autocrítica y trabajar en silencio y, bueno, este es el fruto de cada trabajo que siempre he hecho.",
+    "author": {
+      "id": "richard-ortiz",
+      "name": "Richard Ortiz",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Sobre la autocrítica que exige el fútbol y la respuesta con trabajo diario.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Richard Ortiz: “Siempre voy a dejar todo por esta camiseta”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/11/22/richard-ortiz-siempre-voy-a-dejar-todo-por-esta-camiseta",
+      "publishedAt": "2026-11-22"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "ortiz-2026-este-club-te-exige",
+    "text": "Este club te exige siempre cada partido, así que yo creo que vamos a estar a la altura y, obviamente, este te da un plus otra vez para estar más a punta de pie.",
+    "author": {
+      "id": "richard-ortiz",
+      "name": "Richard Ortiz",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Sobre la exigencia permanente de vestir la camiseta de Olimpia.",
+    "year": 2026,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Richard Ortiz: “Siempre voy a dejar todo por esta camiseta”",
+      "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/11/22/richard-ortiz-siempre-voy-a-dejar-todo-por-esta-camiseta",
+      "publishedAt": "2026-11-22"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "olveira-2026-anio-para-toda-la-vida",
+    "text": "Estoy feliz y orgulloso por representar a un país que quiero mucho. Haciendo un balance rápido ha sido un año muy bueno por todo lo que he vivido con Olimpia y la Selección Paraguaya en el Mundial, me va a quedar marcado para toda la vida.",
+    "author": {
+      "id": "gaston-olveira",
+      "name": "Gastón Olveira",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Balance de 2026: bicampeonato con Olimpia y Mundial con la Selección Paraguaya.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Gastón Olveira: “Mi deseo es retirarme en Olimpia”",
+      "url": "https://d10.ultimahora.com/gaston-olveira-mi-deseo-es-retirarme-en-olimpia",
+      "publishedAt": "2026-11-24"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "olveira-2026-gran-familia-en-olimpia",
+    "text": "No me imaginaba lograr tanto, uno trabaja para eso. Todo lo que he vivido es en parte gracias a la gran familia que hemos sido en Olimpia.",
+    "author": {
+      "id": "gaston-olveira",
+      "name": "Gastón Olveira",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Sobre los logros de 2026 y el grupo que los hizo posibles.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Gastón Olveira: “Mi deseo es retirarme en Olimpia”",
+      "url": "https://d10.ultimahora.com/gaston-olveira-mi-deseo-es-retirarme-en-olimpia",
+      "publishedAt": "2026-11-24"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "olveira-2026-retirarme-en-olimpia",
+    "text": "Estoy enfocado en Olimpia, planificando un poco lo que será el 2027. Si me preguntás hoy, me retiro en Olimpia. Hay muchas cosas que hacen que quiera quedarme toda la vida acá.",
+    "author": {
+      "id": "gaston-olveira",
+      "name": "Gastón Olveira",
+      "role": "jugador",
+      "era": "Actual"
+    },
+    "context": "Sobre su futuro y su deseo de culminar la carrera en el club franjeado.",
+    "year": 2026,
+    "source": {
+      "outlet": "D10",
+      "title": "Gastón Olveira: “Mi deseo es retirarme en Olimpia”",
+      "url": "https://d10.ultimahora.com/gaston-olveira-mi-deseo-es-retirarme-en-olimpia",
+      "publishedAt": "2026-11-24"
+    },
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "silva-2026-este-club-era-mi-casa",
+    "text": "Llegué a Olimpia en 2012 siendo un pibe con muchos sueños e ilusiones. [...] siempre sentí que este club era mi casa.",
+    "author": {
+      "id": "alejandro-silva",
+      "name": "Alejandro Silva",
+      "role": "jugador",
+      "era": "2012-2026"
+    },
+    "context": "Carta de despedida tras su cuarta etapa, cerrada con el título del Apertura 2026.",
+    "year": 2026,
+    "source": {
+      "outlet": "ESPN Deportes",
+      "title": "Alejandro Silva: \"Olimpia siempre ocupará un lugar especial en mi vida\"",
+      "url": "https://espndeportes.espn.com/futbol/paraguay/nota/_/id/16799920/alejandro-silva-olimpia-carta-despedida-mensaje-emotivo",
+      "publishedAt": "2026-06-05"
+    },
+    "verifiedAt": "2026-12-30",
+    "notes": "Cita comprimida con «[...]»: en el original «siempre sentí...» va en minúscula tras una coma, dentro de la misma frase. La nota es de EFE reproducida por ESPN Deportes."
+  },
+  {
+    "id": "silva-2026-no-es-un-adios",
+    "text": "No es un adiós, es un hasta pronto. Olimpia siempre ocupará un lugar especial en mi vida y en la de mi familia. ¡Gracias por todo, Decano!",
+    "author": {
+      "id": "alejandro-silva",
+      "name": "Alejandro Silva",
+      "role": "jugador",
+      "era": "2012-2026"
+    },
+    "context": "Cierre de la carta con que se despidió de Olimpia en junio de 2026.",
+    "year": 2026,
+    "source": {
+      "outlet": "ESPN Deportes",
+      "title": "Alejandro Silva: \"Olimpia siempre ocupará un lugar especial en mi vida\"",
+      "url": "https://espndeportes.espn.com/futbol/paraguay/nota/_/id/16799920/alejandro-silva-olimpia-carta-despedida-mensaje-emotivo",
+      "publishedAt": "2026-06-05"
+    },
+    "verifiedAt": "2026-12-30"
+  }
+]
