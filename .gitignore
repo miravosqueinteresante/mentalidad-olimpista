@@ -1,0 +1,31 @@
+node_modules/
+dist/
+dev-dist/
+.vite/
+test-results/
+playwright-report/
+blob-report/
+release/
+*.log
+.DS_Store
+Thumbs.db
+
+# Generado por scripts/generate-content.mjs en cada build (no se versiona)
+public/content.json
+
+# Secretos de firma Android — nunca al repo
+keystore.properties
+*.keystore
+*.jks
+*.env
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
