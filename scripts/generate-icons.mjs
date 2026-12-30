@@ -30,7 +30,7 @@ function star(cx, cy, r) {
 /**
  * @param {{ size?: number, monogramScale?: number, rounded?: boolean, starY?: number }} opts
  */
-function buildSvg({ monogramScale = 1, rounded = false, starY = 122 } = {}) {
+export function buildSvg({ monogramScale = 1, rounded = false, starY = 122 } = {}) {
   const c = 256
   const s = monogramScale
   const tx = (x) => (c + (x - c) * s).toFixed(2)
@@ -90,7 +90,10 @@ async function main() {
   await writeIcon('icons/maskable-512.png', maskable, 512)
 }
 
-main().catch((error) => {
-  console.error(error)
-  process.exit(1)
-})
+const isDirectRun = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+if (isDirectRun) {
+  main().catch((error) => {
+    console.error(error)
+    process.exit(1)
+  })
+}

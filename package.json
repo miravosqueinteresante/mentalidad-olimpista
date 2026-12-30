@@ -15,8 +15,9 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "icons": "node scripts/generate-icons.mjs",
+    "android:assets": "node scripts/generate-android-assets.mjs",
     "android:sync": "npm run build:native && npx cap sync android",
-    "android:release": "npm run build:native && npx cap sync android && cd android && gradlew.bat assembleRelease"
+    "android:release": "npm run build:native && npx cap sync android && cd android && gradlew.bat assembleRelease && cd .. && node scripts/android-release.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.1",
