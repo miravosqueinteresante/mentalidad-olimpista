@@ -1,7 +1,4 @@
-import '@fontsource-variable/archivo'
-import '@fontsource-variable/newsreader'
-import '@fontsource-variable/newsreader/wght-italic.css'
-import '@fontsource-variable/source-sans-3'
+import './styles/fonts.css'
 import './styles/tokens.css'
 import './styles/app.css'
 import { render } from 'preact'

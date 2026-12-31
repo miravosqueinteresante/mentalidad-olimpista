@@ -12,8 +12,12 @@ interface ModalProps {
   children: ComponentChildren
 }
 
+const FOCUSABLE_SELECTOR =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+
 export function Modal({ open, eyebrow, title, onClose, returnFocusTo, children }: ModalProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
   const onCloseRef = useRef(onClose)
   onCloseRef.current = onClose
 
@@ -23,7 +27,28 @@ export function Modal({ open, eyebrow, title, onClose, returnFocusTo, children }
     closeRef.current?.focus()
     document.body.classList.add('modal-open')
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onCloseRef.current()
+      if (event.key === 'Escape') {
+        onCloseRef.current()
+        return
+      }
+      if (event.key !== 'Tab') return
+      const panel = panelRef.current
+      if (!panel) return
+      // Atrapa el foco dentro del modal: Tab/Shift+Tab no salen al contenido de fondo.
+      const focusables = Array.from(panel.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR))
+      if (focusables.length === 0) return
+      const first = focusables[0]
+      const last = focusables[focusables.length - 1]
+      const active = document.activeElement
+      if (event.shiftKey) {
+        if (active === first || !panel.contains(active)) {
+          event.preventDefault()
+          last.focus()
+        }
+      } else if (active === last || !panel.contains(active)) {
+        event.preventDefault()
+        first.focus()
+      }
     }
     document.addEventListener('keydown', onKeyDown)
     return () => {
@@ -45,6 +70,7 @@ export function Modal({ open, eyebrow, title, onClose, returnFocusTo, children }
       }}
     >
       <div
+        ref={panelRef}
         class="modal__panel"
         role="dialog"
         aria-modal="true"

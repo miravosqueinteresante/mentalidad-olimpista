@@ -92,6 +92,8 @@ function tileStates(rowIndex: number): string[] {
 
 beforeEach(() => {
   setupClipboard()
+  // Por defecto el usuario ya vio el reglamento; el test de primera visita lo borra.
+  localStorage.setItem('mo.v1.seenHowTo', 'true')
 })
 
 afterEach(() => {
@@ -418,6 +420,46 @@ describe('DailyExperience: compartir', () => {
 })
 
 describe('DailyExperience: modales y ajustes', () => {
+  it('en la primera visita abre "Cómo jugar" una sola vez', () => {
+    localStorage.removeItem('mo.v1.seenHowTo')
+    const { unmount } = render(<DailyExperience selection={makeSelection()} />)
+
+    const dialog = screen.getByRole('dialog', { name: 'Cómo jugar' })
+    expect(dialog).toBeInTheDocument()
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Entendido, a jugar' }))
+    expect(screen.queryByTestId('modal')).not.toBeInTheDocument()
+
+    unmount()
+    render(<DailyExperience selection={makeSelection()} />)
+    expect(screen.queryByTestId('modal')).not.toBeInTheDocument()
+  })
+
+  it('atrapa el foco dentro del modal con Tab y Shift+Tab', () => {
+    render(<DailyExperience selection={makeSelection()} />)
+    const nav = screen.getByRole('navigation', { name: 'Secciones' })
+    fireEvent.click(within(nav).getByRole('button', { name: /Cómo jugar/ }))
+    const modal = screen.getByTestId('modal')
+    const focusables = within(modal)
+      .getAllByRole('button')
+      .filter((el) => !(el as HTMLButtonElement).disabled)
+    const first = focusables[0]
+    const last = focusables[focusables.length - 1]
+
+    // Al abrir, el foco arranca en el primer control (Cerrar).
+    expect(document.activeElement).toBe(first)
+    // Shift+Tab desde el primero da la vuelta hacia el último.
+    fireEvent.keyDown(document, { key: 'Tab', shiftKey: true })
+    expect(document.activeElement).toBe(last)
+    // Tab desde el último vuelve al primero.
+    fireEvent.keyDown(document, { key: 'Tab' })
+    expect(document.activeElement).toBe(first)
+    // Un Tab en el medio no se intercepta.
+    const middle = focusables[1]
+    middle.focus()
+    fireEvent.keyDown(document, { key: 'Tab' })
+    expect(document.activeElement).toBe(middle)
+  })
+
   it('abre y cierra "Cómo jugar" y desde ahí abre estadísticas', () => {
     render(<DailyExperience selection={makeSelection()} />)
 

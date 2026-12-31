@@ -10,9 +10,11 @@ import { isNativePlatform, shareText, type ShareOutcome } from '../platform/plat
 import { APK_URL } from '../share/share'
 import { buildQuoteShare, buildResultShare } from '../share/share'
 import {
+  hasSeenHowTo,
   loadProgress,
   loadSettings,
   loadStats,
+  markHowToSeen,
   newProgress,
   recordResult,
   saveProgress,
@@ -68,7 +70,12 @@ export function DailyExperience({ selection }: DailyExperienceProps) {
   const [shake, setShake] = useState(false)
   const [message, setMessage] = useState('')
   const [shareMessage, setShareMessage] = useState('')
-  const [modal, setModal] = useState<ModalName>(null)
+  // Primera visita: se abre el reglamento una sola vez (y se recuerda en el dispositivo).
+  const [modal, setModal] = useState<ModalName>(() => {
+    if (hasSeenHowTo()) return null
+    markHowToSeen()
+    return 'how'
+  })
 
   const shakeTimer = useRef<number | null>(null)
   const gameRef = useRef<HTMLElement>(null)
@@ -289,7 +296,8 @@ export function DailyExperience({ selection }: DailyExperienceProps) {
               <span class="stars" aria-hidden="true">
                 ★ ★ ★
               </span>
-              Tricampeón de América · 1979 · 1990 · 2002
+              <span>Tricampeón de América</span>
+              <span class="masthead__years">1979 · 1990 · 2002</span>
             </p>
             <h1 class="masthead__title">
               Mentalidad <em>Olimpista</em>

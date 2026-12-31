@@ -165,3 +165,12 @@ export function loadSettings(): Settings {
 export function saveSettings(settings: Settings): void {
   saveJSON(KEYS.settings, settings)
 }
+
+/** ¿El usuario ya vio el reglamento? En la primera visita se abre solo una vez. */
+export function hasSeenHowTo(): boolean {
+  return loadJSON<boolean>(KEYS.seenHowTo, false) === true
+}
+
+export function markHowToSeen(): void {
+  saveJSON(KEYS.seenHowTo, true)
+}

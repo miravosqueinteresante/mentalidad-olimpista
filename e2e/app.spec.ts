@@ -20,8 +20,20 @@ test.beforeEach(async ({ page }) => {
   await page.clock.setFixedTime(new Date('2027-01-01T12:00:00Z'))
 })
 
-test('muestra la frase del día y la grilla del largo del jugador', async ({ page }) => {
+/** Abre la app como usuario recurrente (ya vio «Cómo jugar»). */
+async function openApp(page: import('@playwright/test').Page) {
+  await page.addInitScript(() => {
+    try {
+      localStorage.setItem('mo.v1.seenHowTo', 'true')
+    } catch {
+      /* noop */
+    }
+  })
   await page.goto('/')
+}
+
+test('muestra la frase del día y la grilla del largo del jugador', async ({ page }) => {
+  await openApp(page)
   await expect(page.getByTestId('quote-text')).toHaveText(quote.text)
   await expect(page.getByTestId('date-label')).toHaveText(/1 de enero de 2027/)
   const board = page.getByTestId('board')
@@ -31,7 +43,7 @@ test('muestra la frase del día y la grilla del largo del jugador', async ({ pag
 })
 
 test('jugar una palabra completa gana y muestra la tarjeta del jugador', async ({ page }) => {
-  await page.goto('/')
+  await openApp(page)
 
   for (const letter of target) {
     await page.getByRole('button', { name: new RegExp(`^Tecla ${letter}`) }).click()
@@ -53,7 +65,7 @@ test('jugar una palabra completa gana y muestra la tarjeta del jugador', async (
 })
 
 test('"Cómo jugar" abre el reglamento y cierra con Escape', async ({ page }) => {
-  await page.goto('/')
+  await openApp(page)
   await page
     .getByRole('navigation', { name: 'Secciones', exact: true })
     .getByRole('button', { name: 'Cómo jugar' })
@@ -66,7 +78,7 @@ test('"Cómo jugar" abre el reglamento y cierra con Escape', async ({ page }) =>
 })
 
 test('la vista "Fuentes" lista las frases con fuente enlazada', async ({ page }) => {
-  await page.goto('/')
+  await openApp(page)
   await page.getByRole('link', { name: 'Fuentes' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Fuentes')
   const quoteLink = page.locator(`a[href="${quote.source.url}"]`).first()
@@ -75,10 +87,24 @@ test('la vista "Fuentes" lista las frases con fuente enlazada', async ({ page })
 })
 
 test('hay enlace de descarga del APK en la web', async ({ page }) => {
-  await page.goto('/')
+  await openApp(page)
   const link = page.getByTestId('apk-link')
   await expect(link).toHaveAttribute(
     'href',
     'https://github.com/miravosqueinteresante/mentalidad-olimpista/releases/latest/download/mentalidad-olimpista.apk',
   )
+})
+
+test('la primera visita abre "Cómo jugar" una sola vez', async ({ page }) => {
+  // Sin el flag de visto: contexto limpio.
+  await page.goto('/')
+  const dialog = page.getByRole('dialog', { name: 'Cómo jugar' })
+  await expect(dialog).toBeVisible()
+  await expect(dialog).toContainText('seis intentos')
+  await dialog.getByRole('button', { name: 'Entendido, a jugar' }).click()
+  await expect(page.getByTestId('modal')).toHaveCount(0)
+
+  await page.reload()
+  await expect(page.getByTestId('quote-text')).toBeVisible()
+  await expect(page.getByRole('dialog', { name: 'Cómo jugar' })).toHaveCount(0)
 })

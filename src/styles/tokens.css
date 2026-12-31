@@ -11,13 +11,13 @@
   --cream-soft: rgba(247, 241, 227, 0.72);
 
   --gold: #c59633;
-  --gold-deep: #8f6a1c;
+  --gold-deep: #7a5912;
   --gold-bright: #e0b44f;
   --gold-soft: #f1d898;
   --gold-wash: rgba(197, 150, 51, 0.12);
 
   --muted: #6a6254;
-  --muted-2: #8a8274;
+  --muted-2: #726a5c;
   --line: rgba(20, 19, 16, 0.13);
   --line-strong: rgba(20, 19, 16, 0.26);
 
@@ -41,5 +41,10 @@
 
   --shadow-frame: 0 32px 80px -24px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.07);
   --shadow-panel: 0 3px 0 rgba(20, 19, 16, 0.2), 0 18px 34px -22px rgba(20, 19, 16, 0.55);
-  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  /* Duraciones de UI (emil-design-eng): feedback corto, entradas < 300 ms. */
+  --dur-press: 120ms;
+  --dur-fast: 180ms;
+  --dur-base: 240ms;
 }

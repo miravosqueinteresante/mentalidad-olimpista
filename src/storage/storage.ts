@@ -4,6 +4,7 @@ export const KEYS = {
   stats: 'stats',
   settings: 'settings',
   content: 'content',
+  seenHowTo: 'seenHowTo',
 } as const
 
 const memory = new Map<string, string>()
