@@ -42,7 +42,7 @@ npm run test:e2e       # Playwright contra `vite preview` (requiere build:web pr
 
 ## Contenido y fuentes
 
-- `data/quotes.json` — 38 frases textuales de 17 autores (mínimo: 20 frases / 10 autores).
+- `data/quotes.json` — 49 frases textuales de 18 autores (mínimo: 20 frases / 10 autores).
 - `data/players.json` — 70 jugadores de los planteles campeones de la Copa Libertadores 1979, 1990 y 2002 (mínimo: 55; al menos uno por copa). 67 tienen `wordleWord` elegible en 9 largos distintos (4 a 12 letras); los demás quedan en la base y en «Fuentes» con `wordleWord: null`.
 - `docs/content/quotes-research.md` y `docs/content/players-research.md` — metodología, manifiesto de fuentes, exclusiones justificadas y limitaciones.
 - Cada frase y cada jugador tienen al menos una URL `http(s)` y `verifiedAt`. Nada se inventó ni se rellenó para llegar a los mínimos.
@@ -120,7 +120,7 @@ data/       quotes.json players.json         contenido verificado (fuente de ver
 scripts/    validate-content.mjs generate-content.mjs generate-icons.mjs android-release.mjs
 e2e/        app.spec.ts                     Playwright
 android/                                    proyecto Capacitor (se versiona; builds ignorados)
-docs/       superpowers/specs, superpowers/plans, content/*.md
+docs/       superpowers/specs, superpowers/plans, content/*.md, design/*.md
 ```
 
 ## Créditos y contenido

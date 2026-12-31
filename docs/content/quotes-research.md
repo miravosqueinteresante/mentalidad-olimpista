@@ -6,11 +6,11 @@
 
 ## Resumen
 
-- **38 frases** verificadas de **17 autores** distintos, distribuidas en **17 URLs** de **7 medios**.
-- Por rol: **12 jugadores** (27 frases), **3 técnicos** (4 frases) y **2 dirigentes** (7 frases).
+- **49 frases** verificadas de **18 autores** distintos, distribuidas en **27 URLs** de **10 medios**.
+- Por rol (frases): **27 de jugadores**, **7 de técnicos** y **15 de dirigentes**.
 - Cobertura: voces de las tres Copas Libertadores (1979, 1990 y 2002) y del ciclo actual (2024–2026).
 - Fuentes publicadas entre el **27/07/2009** y el **24/11/2026**.
-- Todas las entradas tienen `verifiedAt: "2026-12-30"` y una URL `http`/`https` comprobada.
+- Las 38 frases originales tienen `verifiedAt: "2026-12-30"` y las 11 agregadas el 31/12/2026, `verifiedAt: "2026-12-31"`; todas con URL `http`/`https` comprobada.
 - Se superan ambos objetivos de lanzamiento de la especificación: mínimo aceptable (20 frases / 10 autores) y meta de lanzamiento (30 frases / 15 autores).
 
 ## Metodología
@@ -20,7 +20,7 @@
 3. **Transcripción:** se conservó el texto exacto de la fuente. Solo se normalizaron comillas tipográficas y espacios de formato (saltos de línea, espacios múltiples), sin alterar palabras ni puntuación interna; las omisiones se marcan con `[...]`. No se corrigieron en silencio errores, titubeos ni variantes gramaticales del original: cuando son relevantes, se documentan en `notes`.
 4. **Campos:** `year` es el año de la declaración (no necesariamente el del hecho recordado); `publishedAt` es la fecha de publicación de la nota; `verifiedAt` es la fecha de verificación. `text` no supera los 280 caracteres y `context` los 140.
 5. **Selección:** se eligieron frases legibles y pertinentes para la mentalidad competitiva, la identidad del club o la memoria de las copas. Una misma nota puede aportar varias frases si están claramente delimitadas.
-6. **Control:** se validó el JSON con Node (esquema, IDs únicos, roles, longitudes, años, URLs y `verifiedAt`). Además, se comprobó que las 38 citas aparecieran en la página enlazada: 36 mediante comparación automática de texto sobre el HTML y las 2 restantes (ESPN Deportes) mediante lectura directa, ya que ese sitio responde a clientes automatizados con una página de verificación.
+6. **Control:** se validó el JSON con Node (esquema, IDs únicos, roles, longitudes, años, URLs y `verifiedAt`). Además, se comprobó que las 49 citas aparecieran en la página enlazada: 47 mediante comparación automática de texto sobre el HTML (incluidas las 11 de la ampliación del 31/12/2026) y las 2 restantes (ESPN Deportes) mediante lectura directa, ya que ese sitio responde a clientes automatizados con una página de verificación.
 7. **Orden estable:** el orden actual de `data/quotes.json` queda como base. Según la regla append-only de la especificación (§ 5.3), las frases nuevas deben agregarse al final, sin insertar ni reordenar entradas existentes.
 
 ## Fuentes
@@ -159,18 +159,60 @@
 - **Roles duales:** Almeida y Cáceres figuran como `jugador` por las etapas aludidas, aunque también dirigieron a Olimpia. Cáceres tiene la aclaración en la primera de sus frases; su era `2000-2022` se respalda en la nota de D10, que lo sitúa debutando en Primera en 2000 y cerrando su carrera dos décadas después.
 - **Fechas de publicación:** se usa la fecha visible en la nota (hora local). Por ejemplo, la nota de Guasch (S06) muestra «Enero 9, 2021 11:00 p. m.», aunque su metadato UTC sea `2021-01-10T02:00:00`.
 
+## Ampliación 2026-12-31: Cubilla, ODD y Recanate
+
+Segunda ronda de investigación (31/12/2026), pedida para reforzar tres voces: **Luis Cubilla** (1 → 4 frases), **Osvaldo Domínguez Dibb** (5 → 7) y **Marcelo Recanate** (voz nueva, 6 frases). Se agregaron **11 frases al final** de `data/quotes.json` (regla append-only, sin tocar ni reordenar las 38 anteriores). Cada una se verificó el 31/12/2026 (`verifiedAt: "2026-12-31"`): HTTP 200 y coincidencia exacta del texto en el HTML de la fuente enlazada.
+
+| ID | Autor | Frase | Año | Fuente |
+|---|---|---|---|---|
+| `cubilla-universidad-del-pobre` | Luis Cubilla | «La universidad del pobre es el fútbol.» | — | D10, 29/03/2020 |
+| `cubilla-piso-mi-palabra` | Luis Cubilla | «Piso mi palabra, esto queda entre nosotros, que nadie se entere que vine a buscarte.» | — | D10, 10/03/2013 |
+| `cubilla-brillante-futuro` | Luis Cubilla | «Veo en su hijo un brillante futuro, lo vamos a llevar de a poco.» | 1997 | D10, 10/03/2013 |
+| `odd-2017-hambre-de-gloria` | Osvaldo Domínguez Dibb | «En Olimpia uno tiene que tener hambre de gloria.» | 2017 | Crónica, 15/11/2017 |
+| `odd-ni-aun-vencido` | Osvaldo Domínguez Dibb | «Ni aún vencido te sientas vencido.» | 2021 | Última Hora, 27/05/2021 |
+| `recanate-2012-mas-que-la-seleccion` | Marcelo Recanate | «Olimpia va a ser respetado. Olimpia es más que la selección paraguaya.» | 2012 | D10, 02/06/2012 |
+| `recanate-cuatro-millones` | Marcelo Recanate | «Estoy seguro que tiene cuatro millones, entre el país y afuera.» | 2016 | ABC Color, 02/12/2016 |
+| `recanate-olimpia-necesita-paz` | Marcelo Recanate | «Olimpia va a salir adelante. El club necesita paz y salir adelante.» | 2022 | Unicanal, 24/08/2022 |
+| `recanate-nino-lloraba` | Marcelo Recanate | «Cuando era niño y veía que Olimpia perdía ante Cerro, me ponía a llorar.» | 2019 | Versus, 15/04/2019 |
+| `recanate-espalda-para-aguantar` | Marcelo Recanate | «En Olimpia tenes que tener la espalda para aguantar que te silben.» | 2024 | Radio Monumental 1080 AM (Moopio), 28/02/2024 |
+| `recanate-defendi-al-club` | Marcelo Recanate | «Yo defendí los intereses del club Olimpia era mi función como presidente, nada más.» | 2020 | Crónica, 11/04/2020 |
+
+### Fuentes nuevas
+
+| Medio | Nota | Fecha | URL |
+|---|---|---|---|
+| D10 | Las anécdotas de Luis Cubilla: su fobia, la noche del miedo y su frase de cabecera | 2020-03-29 | <https://d10.ultimahora.com/las-anecdotas-luis-cubilla-su-fobia-la-noche-del-miedo-y-su-frase-cabecera-n2877451> |
+| D10 | Enseñanzas de un maestro | 2013-03-10 | <https://d10.ultimahora.com/ensenanzas-un-maestro-n1779370> |
+| Crónica | “No juegan a ganar” | 2017-11-15 | <https://www.cronica.com.py/2017/11/15/no-juegan-ganar/> |
+| Última Hora | ODD: “Me hace recordar al Olimpia de mi época” | 2021-05-27 | <https://www.ultimahora.com/odd-me-hace-recordar-al-olimpia-mi-epoca-n2942994> |
+| D10 | Plazo hasta el domingo | 2012-06-02 | <https://d10.ultimahora.com/plazo-el-domingo-n1767390> |
+| ABC Color | Recanate: “Somos cuatro millones más IVA” | 2016-12-02 | <https://www.abc.com.py/deportes/futbol/somos-cuatro-millones-mas-iva-1543408.html> |
+| Unicanal | Marcelo Recanate: “Olimpia necesita paz” | 2022-08-24 | <https://www.unicanal.com.py/deportes/olimpia-marcelo-recanate/> |
+| Versus | Volvió Recanate y habló del superclásico | 2019-04-15 | <https://www.vssports.com.py/versus/2019/04/15/volvio-recanate-hablo-superclasico> |
+| Radio Monumental 1080 AM (Moopio) | Marcelo Recanate habló del “Mundo Olimpia” en Fútbol a lo Grande | 2024-02-28 | <https://www.moopio.com/marcelo-recanate-hablo-del-mundo-olimpia-en-futbol-a-lo-grande-radio-monumental-1080-am.html> |
+| Crónica | Ganó enemigos por amor a su querido Olimpia | 2020-04-11 | <https://www.cronica.com.py/2020/04/11/gano-enemigos-amor-querido-olimpia/> |
+
+### Criterios y notas de esta ampliación
+
+- **Recanate (nueva voz):** expresidente de Olimpia; `author.era` = «Presidente (2010-2013)» según ABC Color (2021), que lo llama «exmandatario del Decano entre 2010 y 2013». Se eligieron frases sobre identidad, exigencia y sentimiento por el club. Se excluyeron deliberadamente sus declaraciones soeces, amenazas y polémicas personales (p. ej. la conferencia de prensa de noviembre de 2012 o los insultos a dirigentes rivales) por no ser aptas para el tono de la app.
+- **Cubilla:** «La universidad del pobre es el fútbol» es su «frase de cabecera» según D10. «Piso mi palabra…» y «Veo en su hijo un brillante futuro…» son recuerdos de terceros (Gabriel González y Aproniano Santa Cruz, padre de Roque) publicados por D10 en 2013; se documenta en `notes`. La variante «Vengo a ser campeón de América» (D10, 2020) no se agregó como ficha aparte para no duplicar la icónica frase de la presentación de 1979 que ya está en el corpus; queda registrada aquí.
+- **ODD:** «En Olimpia uno tiene que tener hambre de gloria» (Crónica, 2017) y «Ni aún vencido te sientas vencido» (Última Hora, 2021; también citada por CONMEBOL en 2024 entre las frases que acuñó). Se excluyeron sus declaraciones de 2008 contra la hinchada y el plantel y las referidas a la «rosca» dirigencial por su tono polémico.
+- **Recanate, «Olimpia es más que la selección»:** D10 (02/06/2012) registra la cita completa («Olimpia va a ser respetado. Olimpia es más que la selección paraguaya»); El Observador (Uruguay, 24/09/2012) la resume como «Olimpia es más que la selección». Se usa D10 como fuente principal.
+- **Grafías originales:** se conservan «tenes» (sin tilde) en la frase de Recanate sobre la espalda y la ausencia de coma entre «Olimpia» y «era» en la cita de Crónica (2020); ambas se aclaran en `notes`.
+- **Años:** `year` es el año de la declaración publicada. Para «La universidad del pobre es el fútbol», «Piso mi palabra…» y «Ni aún vencido…» se usa `null` o el año de la nota según corresponda: la primera y la segunda no tienen fecha propia en la fuente; la de ODD se fecha en 2021, año en que la pronunció según Última Hora.
+
 ## Limitaciones
 
 - La selección no es un censo exhaustivo de todas las declaraciones de referentes de Olimpia; es una base curada para el lanzamiento. Quedan voces históricas y actuales por incorporar en futuras rondas (por ejemplo, Amarilla y Romerito, entre otros).
 - Las citas dependen de la transcripción periodística de declaraciones orales. Se preservó el texto publicado, incluidas sus irregularidades, y se documentaron las variantes relevantes.
-- Las páginas enlazadas pueden cambiar, paywallizarse o reordenarse con el tiempo. La verificación corresponde al 30/12/2026.
+- Las páginas enlazadas pueden cambiar, paywallizarse o reordenarse con el tiempo. La verificación corresponde al 30/12/2026 (lote original) y al 31/12/2026 (ampliación de Cubilla, ODD y Recanate).
 - Las frases de 2026 provienen de medios que siguen actualizando sus sitios; si alguna nota se modifica, conviene revisar `notes` y volver a contrastar la fuente antes de cambiar el texto.
 
 ## Validación
 
 - `JSON.parse` correcto; el archivo es un arreglo UTF-8 con sangría de 2 espacios.
-- 38 elementos, 17 autores distintos, 17 URLs únicas y 7 medios.
+- 49 elementos, 18 autores distintos, 27 URLs únicas y 10 medios.
 - IDs únicos en kebab-case; sin textos duplicados; roles dentro de `jugador` / `tecnico` / `dirigente`.
-- Longitudes máximas: `text` = 270 caracteres, `context` = 100 caracteres.
-- Todas las entradas tienen `year` entero o `null`, `source.url` http/https y `verifiedAt: "2026-12-30"`.
+- Longitudes máximas: `text` = 270 caracteres, `context` = 108 caracteres.
+- Todas las entradas tienen `year` entero o `null`, `source.url` http/https y `verifiedAt` (38 con `2026-12-30`, 11 con `2026-12-31`).
 - Se comprobó la presencia textual de las 38 citas en las fuentes enlazadas (36 por comparación automática y 2 de ESPN Deportes por lectura directa).

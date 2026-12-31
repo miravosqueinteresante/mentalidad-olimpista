@@ -736,5 +736,222 @@
       "publishedAt": "2026-06-05"
     },
     "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cubilla-universidad-del-pobre",
+    "text": "La universidad del pobre es el fútbol.",
+    "author": {
+      "id": "luis-cubilla",
+      "name": "Luis Cubilla",
+      "role": "tecnico",
+      "era": "DT (1979, 1990)"
+    },
+    "context": "Su frase de cabecera, según D10: para Cubilla el compromiso y el sacrificio eran las claves del éxito.",
+    "year": null,
+    "source": {
+      "outlet": "D10",
+      "title": "Las anécdotas de Luis Cubilla: su fobia, la noche del miedo y su frase de cabecera",
+      "url": "https://d10.ultimahora.com/las-anecdotas-luis-cubilla-su-fobia-la-noche-del-miedo-y-su-frase-cabecera-n2877451",
+      "publishedAt": "2020-03-29"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "D10 la presenta como su «frase de cabecera» y la cita entrecomillada."
+  },
+  {
+    "id": "cubilla-piso-mi-palabra",
+    "text": "Piso mi palabra, esto queda entre nosotros, que nadie se entere que vine a buscarte.",
+    "author": {
+      "id": "luis-cubilla",
+      "name": "Luis Cubilla",
+      "role": "tecnico",
+      "era": "DT (1979, 1990)"
+    },
+    "context": "A Gabriel González, después de que el jugador dejara la concentración y se fuera a su casa.",
+    "year": null,
+    "source": {
+      "outlet": "D10",
+      "title": "Enseñanzas de un maestro",
+      "url": "https://d10.ultimahora.com/ensenanzas-un-maestro-n1779370",
+      "publishedAt": "2013-03-10"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "Recuerdo de Gabriel González publicado por D10 en 2013."
+  },
+  {
+    "id": "cubilla-brillante-futuro",
+    "text": "Veo en su hijo un brillante futuro, lo vamos a llevar de a poco.",
+    "author": {
+      "id": "luis-cubilla",
+      "name": "Luis Cubilla",
+      "role": "tecnico",
+      "era": "DT (1979, 1990)"
+    },
+    "context": "A Aproniano Santa Cruz, padre de Roque, tras la primera práctica del juvenil con el plantel (julio de 1997).",
+    "year": 1997,
+    "source": {
+      "outlet": "D10",
+      "title": "Enseñanzas de un maestro",
+      "url": "https://d10.ultimahora.com/ensenanzas-un-maestro-n1779370",
+      "publishedAt": "2013-03-10"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "Recuerdo del padre de Roque Santa Cruz recogido por D10 en 2013."
+  },
+  {
+    "id": "odd-2017-hambre-de-gloria",
+    "text": "En Olimpia uno tiene que tener hambre de gloria.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "En 2017, al analizar el presente del equipo y la exigencia que implica vestir la franja.",
+    "year": 2017,
+    "source": {
+      "outlet": "Crónica",
+      "title": "“No juegan a ganar”",
+      "url": "https://www.cronica.com.py/2017/11/15/no-juegan-ganar/",
+      "publishedAt": "2017-11-15"
+    },
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "odd-ni-aun-vencido",
+    "text": "Ni aún vencido te sientas vencido.",
+    "author": {
+      "id": "osvaldo-dominguez-dibb",
+      "name": "Osvaldo Domínguez Dibb",
+      "role": "dirigente",
+      "era": "Presidente (1976-1990, 1996-2004)"
+    },
+    "context": "Al elogiar en 2021 al Olimpia de octavos de final: una de sus frases de cabecera.",
+    "year": 2021,
+    "source": {
+      "outlet": "Última Hora",
+      "title": "ODD: “Me hace recordar al Olimpia de mi época”",
+      "url": "https://www.ultimahora.com/odd-me-hace-recordar-al-olimpia-mi-epoca-n2942994",
+      "publishedAt": "2021-05-27"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "CONMEBOL (2024) la cita entre las frases que acuñó ODD."
+  },
+  {
+    "id": "recanate-2012-mas-que-la-seleccion",
+    "text": "Olimpia va a ser respetado. Olimpia es más que la selección paraguaya.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "En junio de 2012, en pleno pulso con la APF por la fecha del clásico y la convocatoria de sus jugadores.",
+    "year": 2012,
+    "source": {
+      "outlet": "D10",
+      "title": "Plazo hasta el domingo",
+      "url": "https://d10.ultimahora.com/plazo-el-domingo-n1767390",
+      "publishedAt": "2012-06-02"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "D10 registra la cita completa; El Observador (Uruguay) la resumió como «Olimpia es más que la selección»."
+  },
+  {
+    "id": "recanate-cuatro-millones",
+    "text": "Estoy seguro que tiene cuatro millones, entre el país y afuera.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "Sobre su famosa cifra de «cuatro millones de olimpistas», en una entrevista radial en 2016.",
+    "year": 2016,
+    "source": {
+      "outlet": "ABC Color",
+      "title": "Recanate: “Somos cuatro millones más IVA”",
+      "url": "https://www.abc.com.py/deportes/futbol/somos-cuatro-millones-mas-iva-1543408.html",
+      "publishedAt": "2016-12-02"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "El título de ABC recoge su famosa frase «Somos cuatro millones más IVA»; el cuerpo cita la aclaración textual."
+  },
+  {
+    "id": "recanate-olimpia-necesita-paz",
+    "text": "Olimpia va a salir adelante. El club necesita paz y salir adelante.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "En agosto de 2022, en medio de la grave crisis económica del club.",
+    "year": 2022,
+    "source": {
+      "outlet": "Unicanal",
+      "title": "Marcelo Recanate: “Olimpia necesita paz”",
+      "url": "https://www.unicanal.com.py/deportes/olimpia-marcelo-recanate/",
+      "publishedAt": "2022-08-24"
+    },
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "recanate-nino-lloraba",
+    "text": "Cuando era niño y veía que Olimpia perdía ante Cerro, me ponía a llorar.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "En 2019, al explicar por qué de joven vivía con tanta intensidad los superclásicos.",
+    "year": 2019,
+    "source": {
+      "outlet": "Versus",
+      "title": "Volvió Recanate y habló del superclásico",
+      "url": "https://www.vssports.com.py/versus/2019/04/15/volvio-recanate-hablo-superclasico",
+      "publishedAt": "2019-04-15"
+    },
+    "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "recanate-espalda-para-aguantar",
+    "text": "En Olimpia tenes que tener la espalda para aguantar que te silben.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "Consejo que dijo haberle dado a Rodrigo «Coto» Nogués cuando asumió la presidencia, en 2024.",
+    "year": 2024,
+    "source": {
+      "outlet": "Radio Monumental 1080 AM (Moopio)",
+      "title": "Marcelo Recanate habló del “Mundo Olimpia” en Fútbol a lo Grande",
+      "url": "https://www.moopio.com/marcelo-recanate-hablo-del-mundo-olimpia-en-futbol-a-lo-grande-radio-monumental-1080-am.html",
+      "publishedAt": "2024-02-28"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "Se conserva la grafía «tenes» del original."
+  },
+  {
+    "id": "recanate-defendi-al-club",
+    "text": "Yo defendí los intereses del club Olimpia era mi función como presidente, nada más.",
+    "author": {
+      "id": "marcelo-recanate",
+      "name": "Marcelo Recanate",
+      "role": "dirigente",
+      "era": "Presidente (2010-2013)"
+    },
+    "context": "En 2020, al repasar su paso por la presidencia y las enemistades que generó.",
+    "year": 2020,
+    "source": {
+      "outlet": "Crónica",
+      "title": "Ganó enemigos por amor a su querido Olimpia",
+      "url": "https://www.cronica.com.py/2020/04/11/gano-enemigos-amor-querido-olimpia/",
+      "publishedAt": "2020-04-11"
+    },
+    "verifiedAt": "2026-12-31",
+    "notes": "Crónica publica la cita sin coma entre «Olimpia» y «era»; se conserva tal cual."
   }
 ]
